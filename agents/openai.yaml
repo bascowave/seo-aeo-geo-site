@@ -1,0 +1,7 @@
+interface:
+  display_name: "SEO, AEO & GEO para Sites"
+  short_description: "Audita e otimiza sites para busca e IA"
+  default_prompt: "Use $seo-aeo-geo-site para auditar e implementar SEO, AEO e GEO neste site."
+
+policy:
+  allow_implicit_invocation: true
