@@ -1,6 +1,6 @@
 # SEO, AEO e GEO para sites
 
-Skill open source de [Artur Boaz](https://github.com/bascowave) para o agente auditar e implementar, no seu projeto, o que um site precisa para ser encontrado por buscadores **e** por mecanismos de resposta e de geração.
+Skill open source de [Basco Wave](https://github.com/bascowave) para o agente auditar e implementar, no seu projeto, o que um site precisa para ser encontrado por buscadores **e** por mecanismos de resposta e de geração.
 
 Não é um checklist genérico de “coloque meta tags”. A skill lê o stack que já existe (Next, Astro, WordPress, Webflow, HTML estático, etc.), preserva arquitetura e analytics, e só altera o que falta — sem inventar empresa, review, endereço ou estatística.
 
@@ -166,6 +166,6 @@ Se faltar domínio, telefone, autor ou avaliação real, a skill manda deixar pl
 
 ## Autor e licença
 
-Feita por **Artur Boaz** ([@bascowave](https://github.com/bascowave)).
+Feita por **Basco Wave** ([@bascowave](https://github.com/bascowave)).
 
 [MIT](LICENSE) © 2026 — use, copie e adapte.
